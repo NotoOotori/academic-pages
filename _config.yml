@@ -233,6 +233,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  honours:
+    output: true
+    permalink: /:honours/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -262,8 +265,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
   # _publications
   - scope:
       path: ""
@@ -271,8 +272,6 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
   # # _portfolio
   # - scope:
   #     path: ""
@@ -289,7 +288,13 @@ defaults:
     values:
       layout: talk
       author_profile: true
-      share: true
+  # _honours
+  - scope:
+      path: ""
+      type: honours
+    values:
+      layout: single
+      author_profile: true
 
 
 # Sass/SCSS
