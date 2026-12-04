@@ -41,7 +41,11 @@
       <p class="archive__item-excerpt" itemprop="description"> {% if post.type != blank %} {{ post.type }}, {% endif %}<i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
     {% endif %}
 
-    {% if post.venue and post.citation %}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p> {% endif %}
+    {% if post.collection == 'publications' and post.cv_description %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.cv_description }}</p>
+    {% elsif post.venue and post.citation %}
+      <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
+    {% endif %}
     </li>
  </article>
 </div>
