@@ -5,3 +5,13 @@
 .archive__item-excerpt {
   margin-bottom: 0.25em
 }
+
+.publication-coauthors {
+  font-size: 0.8em;
+  margin: 0 0 0.5em;
+  font-weight: normal;
+
+  &--detail {
+    font-size: 1em;
+  }
+}

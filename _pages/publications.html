@@ -19,12 +19,12 @@ author_profile: true
       {% if forloop.first %}
         <h2>{{ category[1].title }}</h2><hr />
       {% endif %}
-      {% include archive-single.html publication_number=forloop.rindex %}
+      {% include archive-single.html publication_number=forloop.rindex show_coauthors=true %}
     {% endfor %}
   {% endfor %}
 {% else %}
   {% for post in site.publications reversed %}
-    {% include archive-single.html publication_number=forloop.rindex %}
+    {% include archive-single.html publication_number=forloop.rindex show_coauthors=true %}
   {% endfor %}
 {% endif %}
 

@@ -42,7 +42,7 @@
     {% endif %}
 
     {% if post.collection == 'publications' and post.cv_description %}
-      <p class="archive__item-excerpt" itemprop="description">{{ post.cv_description }}</p>
+      <p class="archive__item-excerpt" itemprop="description">{% if post.coauthors %}{% include coauthor-links.html ids=post.coauthors %}. {% endif %}{{ post.cv_description }}</p>
     {% elsif post.venue and post.citation %}
       <p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p>
     {% endif %}
