@@ -24,6 +24,7 @@ author:
   # Biographic information
   avatar           : "profile-fishing.jpg"
   name             : "Chen Xu-Yang"
+  name_zh          : "陈旭阳"
   pronouns         : # example: "she/her"
   bio              : "Ph.D. Student in Mathematics"
   location         : "Shanghai, China"
@@ -34,10 +35,10 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : "https://arxiv.org/a/0009-0008-5946-9555.html"
-  googlescholar    : # "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=Wh_tiNoAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "http://orcid.org/0009-0008-5946-9555"
+  orcid            : "https://orcid.org/0009-0008-5946-9555"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : "https://www.researchgate.net/profile/Xu-Yang-Chen-2"
@@ -150,7 +151,12 @@ og_description           :  # Social media default site image description
 social:
   type                   : # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  links:
+    - "https://orcid.org/0009-0008-5946-9555"
+    - "https://arxiv.org/a/0009-0008-5946-9555.html"
+    - "https://www.researchgate.net/profile/Xu-Yang-Chen-2"
+    - "https://github.com/NotoOotori"
+    - "https://scholar.google.com/citations?user=Wh_tiNoAAAAJ"
 
 
 # Analytics

@@ -7,4 +7,12 @@ redirect_from:
   - /about.html
 ---
 
- <!-- TODO: add contents -->
+I am a Ph.D. student in Mathematics at Fudan University, working in noncommutative algebra and noncommutative projective geometry under the supervision of Prof. Wu Quan-Shui (<span class="chinese-name" lang="zh-Hans">吴泉水</span>).
+
+### Research Interests
+* Artin–Schelter regular and Gorenstein algebras
+* Noncommutative singularities and noncommutative resolutions
+* Tilting and cluster tilting theory in noncommutative geometry
+* Hopf algebra actions and noncommutative invariant theory
+
+*Note: I share the same name (in both English and Chinese) with another researcher formerly at Fudan University. My papers are listed on my [Publications page](/publications/).*
