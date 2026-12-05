@@ -1,4 +1,4 @@
 Joint with {% for coauthor_id in include.ids -%}
   {% assign coauthor = site.data.coauthors[coauthor_id] -%}
-  {% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}<a href="{{ coauthor.url | escape }}">{{ coauthor.name | escape }}{% if coauthor.name_zh %} (<span class="chinese-name" lang="zh-Hans">{{ coauthor.name_zh | escape }}</span>){% endif %}</a>
+  {% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}<a href="{{ coauthor.url | escape }}">{{ coauthor.name | escape }}{% if coauthor.name_zh %} (<span class="chinese-name chinese-name--coauthor" lang="zh-Hans">{{ coauthor.name_zh | escape }}</span>){% endif %}</a>
 {%- endfor -%}
