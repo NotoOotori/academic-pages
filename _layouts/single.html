@@ -40,10 +40,13 @@ layout: default
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.venue and page.date %}
-          {% unless page.collection == 'publications' and page.category == 'preprints' %}
-            <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-          {% endunless %}
-        {% elsif page.date %}
+          {% assign published_categories = 'journals,conferences' | split: ',' %}
+          {% if page.collection == 'publications' and published_categories contains page.category %}
+            <p>Published in <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
+          {% elsif page.collection != 'publications' or page.category != 'preprints' %}
+            <p><i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
+          {% endif %}
+        {% elsif page.date and page.collection != 'honours' %}
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}    
         </header>
